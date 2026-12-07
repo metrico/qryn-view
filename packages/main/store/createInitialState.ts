@@ -4,6 +4,7 @@ import stateFromQueryParams from "../helpers/stateFromQueryParams";
 import localService from "../services/localService";
 import addMinutes from "date-fns/addMinutes";
 import localUrl from "../services/localUrl";
+import { initialTheme } from "../helpers/initialTheme";
 import {
     defaultDataSources,
     defaultDatasourcesFieldTypes,
@@ -238,8 +239,7 @@ export default function initialState() {
         notifications: [],
         tableData: {},
         isTableView: false,
-        autoTheme: urlState.autoTheme || true,
-        theme: urlState.theme || "light",
+        ...initialTheme(urlState),
         isEmptyView: false,
         isSplit: false,
         showDataSourceSetting: true,
