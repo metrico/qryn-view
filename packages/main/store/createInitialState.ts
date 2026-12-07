@@ -239,7 +239,7 @@ export default function initialState() {
         notifications: [],
         tableData: {},
         isTableView: false,
-        ...initialTheme(urlState),
+        ...initialTheme(),
         isEmptyView: false,
         isSplit: false,
         showDataSourceSetting: true,
