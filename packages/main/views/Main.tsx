@@ -1,8 +1,8 @@
 import { useDispatch, useSelector } from "react-redux";
 import DOMPurify from "isomorphic-dompurify";
 import { UpdateStateFromQueryParams } from "../helpers/UpdateStateFromQueryParams";
+import { useAutoTheme } from "../helpers/useAutoTheme";
 import { useMediaQuery } from "react-responsive";
-import { setTheme } from "@ui/store/actions";
 import { useMemo, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { MobileView } from "./Main/MobileView";
@@ -89,26 +89,15 @@ export default function Main() {
     }, [cookiesAvailable]);
 
     const isTabletOrMobile = useMediaQuery({ query: "(max-width: 1013px)" });
-    const isAutoDark = useMediaQuery({ query: "(prefers-color-scheme: dark)" });
     const dispatch: any = useDispatch();
     const isSplit = useSelector((store: any) => store.isSplit);
     const isEmbed = useSelector((store: any) => store.isEmbed);
     const theme = useTheme();
-    const autoTheme = useSelector((store: any) => store.autoTheme);
     const settingsDialogOpen = useSelector(
         (store: any) => store.settingsDialogOpen
     );
 
-    useEffect(() => {
-        if (autoTheme) {
-            const theme = isAutoDark ? "dark" : "light";
-            dispatch(setTheme(theme));
-            localStorage.setItem(
-                "theme",
-                JSON.stringify({ theme: theme, auto: autoTheme })
-            );
-        }
-    }, [isAutoDark, autoTheme, dispatch]);
+    useAutoTheme();
 
     const viewRenderer = (
         isTabletOrMobile: boolean,

@@ -142,17 +142,6 @@ export default function stateFromQueryParams() {
             } else {
                 startParams[key] = value;
             }
-            if (startParams.theme) {
-                localStorage.setItem(
-                    "theme",
-                    DOMPurify.sanitize(
-                        JSON.stringify({
-                            theme: startParams.theme,
-                            auto: !!startParams.autoTheme,
-                        })
-                    )
-                );
-            }
         }
 
         return startParams || initialUrlState;
