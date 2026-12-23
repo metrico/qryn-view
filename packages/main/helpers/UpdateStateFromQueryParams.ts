@@ -126,6 +126,15 @@ export function UpdateStateFromQueryParams() {
                 dispatch(setUrlLocation(hash));
 
                 Object.keys(startParams).forEach((param) => {
+                    // theme / autoTheme were set on load by initialTheme();
+                    // only re-apply them when the link has them, not the
+                    // parser defaults kept in urlQueryParams.
+                    if (
+                        (param === "theme" || param === "autoTheme") &&
+                        !urlFromHash.has(param)
+                    ) {
+                        return;
+                    }
                     if (
                         (STRING_VALUES.includes(param) ||
                             READ_ONLY_STRING_VALUES.includes(param)) &&
