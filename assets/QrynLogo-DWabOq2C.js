@@ -1,0 +1,1 @@
+import{c as e}from"./emotion-css.esm-CCwZ03vo.js";var t=new URL(`qryn-logo-Ch2-Iq6y.png`,import.meta.url).href,n=n=>{let{height:r}=n;return e(`img`,{src:t,alt:`qryyn View`,height:r||`24px`,className:`logo`})};export{n as t};

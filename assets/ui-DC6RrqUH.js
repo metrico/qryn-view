@@ -1,4 +1,4 @@
-import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6BVr-8O.js";import{c as n,l as r,n as i,st as a,t as o,u as s,ut as c}from"./emotion-css.esm-zLgD89SO.js";import{t as l}from"./Button-BGtZ6383.js";var u=``+new URL(`qryn-logo-Ch2-Iq6y.png`,import.meta.url).href,d=e=>{let{height:t}=e;return n(`img`,{src:u,alt:`qryyn View`,height:t||`24px`,className:`logo`})},f=a.div`
+import{c as e}from"./rolldown-runtime-CY1IXT4p.js";import{c as t,it as n,l as r,n as i,st as a,t as o,u as s}from"./emotion-css.esm-CCwZ03vo.js";import{t as c}from"./Button-DUIwgs8K.js";import{i as l}from"./react-D3MXj3B4.js";var u=n.div`
     overflow-x: hidden;
     border-radius: 3px;
     background: ${({theme:e})=>e.background};
@@ -92,7 +92,7 @@ import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6
             padding: 10px 0px;
         }
     }
-`,p=a.div`
+`,d=n.div`
     color: ${({theme:e})=>e.contrast};
     display: flex;
     align-items: center;
@@ -105,7 +105,7 @@ import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6
     display: flex;
     align-items: center;
     height: 26px;
-`,m=a.input`
+`,f=n.input`
     display: flex;
     flex: 1;
     background: ${({theme:e})=>e.deep};
@@ -116,7 +116,7 @@ import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6
     justify-self: flex-end;
     height: 26px;
     padding-left: 8px;
-`,h=a.textarea`
+`,p=n.textarea`
     display: flex;
     flex: 1;
     background: ${({theme:e})=>e.deep};
@@ -125,7 +125,7 @@ import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6
     border-radius: 3px;
     justify-self: flex-end;
     padding-left: 8px;
-`,g=a.div`
+`,m=n.div`
     display: flex;
     flex-direction: row;
     margin-top: 5px;
@@ -151,7 +151,7 @@ import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6
             white-space: nowrap;
         }
     }
-`,_=a.div`
+`,h=n.div`
     display: flex;
     margin: 15px 0px;
     margin-left: 14px;
@@ -161,18 +161,18 @@ import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6
     &.internal {
         max-width: 400px;
     }
-`;a.div`
+`;n.div`
     display: flex;
     margin: 15px 0px;
     margin-left: 14px;
     align-items: center;
-`;var v=a.div`
+`;var g=n.div`
     padding: 10px;
-`,y=a.div`
+`,_=n.div`
     margin: 10px 0px;
     padding-bottom: 10px;
     border-bottom: 1px solid ${({theme:e})=>e.background};
-`,b=a.div`
+`,v=n.div`
     padding: 10px;
     border-bottom: 1px solid ${({theme:e})=>e.shadow};
     border-radius: 3px;
@@ -187,11 +187,11 @@ import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6
             display: none;
         }
     }
-`,x=a.div`
+`,y=n.div`
     padding: 10px;
     border-radius: 0px 0px 3px 3px;
     border-top: 1px solid ${({theme:e})=>e.accentNeutral};
-`,S=a(l)`
+`,b=n(c)`
     background: ${({primary:e,theme:t})=>e?t.primary:t.neutral};
 
     border: 1px solid ${({theme:e})=>e.accentNeutral};
@@ -217,9 +217,9 @@ import{o as e}from"./rolldown-runtime-CMxvf4Kt.js";import{i as t}from"./react-I6
 
         margin: 0;
     }
-`,C=e=>{let{value:t,onClick:r,primary:i,title:a,disabled:o}=e;return n(S,{disabled:o,title:a,onClick:r,primary:i,children:t})},w={metrics_icon:``+new URL(`metrics_icon-BLJDMBj5.png`,import.meta.url).href,logs_icon:``+new URL(`logs_icon-BKEwRlc4.png`,import.meta.url).href,traces_icon:``+new URL(`traces_icon-BqGoDW-P.png`,import.meta.url).href},T=({icon:e,style:t})=>n(`img`,{height:`20px`,className:`logo`,style:t,src:w[e]||``+new URL(`logs_icon-BKEwRlc4.png`,import.meta.url).href,alt:e}),E=e=>{let{value:t,label:i,onChange:a,locked:o,type:s,placeholder:l,error:u,labelWidth:d}=e;return r(g,{children:[n(p,{width:d||null,children:i}),n(m,{className:`ds-input`,disabled:o,error:u||!1,onChange:a,type:s,value:c.sanitize(t),placeholder:l})]})},D=e(t(),1),O=e=>o`
+`,x=e=>{let{value:n,onClick:r,primary:i,title:a,disabled:o}=e;return t(b,{disabled:o,title:a,onClick:r,primary:i,children:n})},S=e=>{let{value:n,label:i,onChange:o,locked:s,type:c,placeholder:l,error:u,labelWidth:p}=e;return r(m,{children:[t(d,{width:p||null,children:i}),t(f,{className:`ds-input`,disabled:s,error:u||!1,onChange:o,type:c,value:a.sanitize(n),placeholder:l})]})},C=e(l(),1),w=e=>o`
     display: flex;
     min-width: 100px;
     flex: ${+!!e};
     -ms-flex: ${+!!e};
-`,k=({value:e,locked:t,onChange:a,opts:o,label:s,labelWidth:l,name:u,fullWidth:d,width:f})=>{let[m,h]=(0,D.useState)(``),_=(0,D.useRef)(null),v=(0,D.useMemo)(()=>o&&o[0]&&typeof o[0]==`string`?o?.map(e=>({value:e,name:e})):o,[o]);return(0,D.useEffect)(()=>{let t=v?.find(t=>t.name===e)?.value;t&&_?.current?.value!==t&&(h(t),_.current.value=t)},[e]),r(g,{width:f,children:[s?.length>0&&n(p,{width:l||null,children:s}),n(`select`,{ref:_,className:i(O(d)),disabled:t,defaultValue:c.sanitize(m),onChange:e=>a(e,u),children:v?.map((e,t)=>n(`option`,{value:c.sanitize(e.value),children:e.name},t))})]})},A=e=>{let{value:t,onChange:i,locked:a,label:o}=e;return r(g,{children:[n(p,{children:o}),n(s,{disabled:a,size:`small`,checked:t,onChange:i})]})};export{C as a,v as c,y as d,f,d as h,T as i,g as l,h as m,k as n,x as o,b as p,E as r,_ as s,A as t,p as u};
+`,T=({value:e,locked:n,onChange:o,opts:s,label:c,labelWidth:l,name:u,fullWidth:f,width:p})=>{let[h,g]=C.useState(``),_=C.useRef(null),v=C.useMemo(()=>s&&s[0]&&typeof s[0]==`string`?s?.map(e=>({value:e,name:e})):s,[s]);return C.useEffect(()=>{let t=v?.find(t=>t.name===e)?.value;t&&_?.current?.value!==t&&(g(t),_.current.value=t)},[e]),r(m,{width:p,children:[c?.length>0&&t(d,{width:l||null,children:c}),t(`select`,{ref:_,className:i(w(f)),disabled:n,defaultValue:a.sanitize(h),onChange:e=>o(e,u),children:v?.map((e,n)=>t(`option`,{value:a.sanitize(e.value),children:e.name},n))})]})},E=e=>{let{value:n,onChange:i,locked:a,label:o}=e;return r(m,{children:[t(d,{children:o}),t(s,{disabled:a,size:`small`,checked:n,onChange:i})]})};export{y as a,m as c,u as d,v as f,x as i,d as l,T as n,h as o,p,S as r,g as s,E as t,_ as u};
