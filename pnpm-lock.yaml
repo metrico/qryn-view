@@ -98,7 +98,7 @@ importers:
         version: 5.3.0
       '@microlink/react-json-view':
         specifier: latest
-        version: 1.31.65(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+        version: 1.31.66(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@mui/icons-material':
         specifier: 7.3.10
         version: 7.3.10(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@types/react@19.2.14)(react@19.2.5)
@@ -109,8 +109,8 @@ importers:
         specifier: 9.0.4
         version: 9.0.4(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react@19.2.5))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@mui/system@7.3.10(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react@19.2.5))(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@szhsin/react-menu':
-        specifier: ^4.5.1
-        version: 4.5.1(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+        specifier: ^4.5.3
+        version: 4.5.3(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@tanstack/match-sorter-utils':
         specifier: ^9.2.6
         version: 9.2.6
@@ -797,8 +797,8 @@ packages:
   '@juggle/resize-observer@3.4.0':
     resolution: {integrity: sha512-dfLbk+PwWvFzSxwk3n5ySL0hfBog779o8h68wK/7/APo/7cgyWp5jcXockbxdk5kFRkbeXWm4Fbi9FrdN381sA==}
 
-  '@microlink/react-json-view@1.31.65':
-    resolution: {integrity: sha512-P4qx3FSMZIGg/He8ogkTLHr8992qRd2xbjhgPnhclZEf28oATNU/s0l06FKIh7o2PD7lSBSN1TEBwHM8CHpVbQ==}
+  '@microlink/react-json-view@1.31.66':
+    resolution: {integrity: sha512-KPugRr55ReNhz3kP6x9vvgwExOvGFc9qDdAg9DfkmTYeW20SK7HSZ0PUYCALlXLhhPckRY7jmFZq8LkF/uAhuA==}
     engines: {node: '>=17'}
     peerDependencies:
       react: '>= 15'
@@ -1148,8 +1148,8 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@szhsin/react-menu@4.5.1':
-    resolution: {integrity: sha512-kRTS7Pq0YdkucQexXVy5HkpzKsJdXbAhpmzve0wPokpsaG+4Ca3cphEn6WkRCWXfn1gZXosxcZCeb34ocmUPDw==}
+  '@szhsin/react-menu@4.5.3':
+    resolution: {integrity: sha512-/LMhw3sDPiiiX8BP8H4Cb22VuquP9LMuDV6jJa19+x9FyQKrcTd0nrhvgRolYkqSLw/UwG3y/34iRXFF+f73LQ==}
     peerDependencies:
       react: '>=16.14.0'
       react-dom: '>=16.14.0'
@@ -2585,8 +2585,8 @@ packages:
       react: '>=16.6.0'
       react-dom: '>=16.6.0'
 
-  react-transition-state@2.3.3:
-    resolution: {integrity: sha512-wsIyg07ohlWEAYDZHvuXh/DY7mxlcLb0iqVv2aMXJ0gwgPVKNWKhOyNyzuJy/tt/6urSq0WT6BBZ/tdpybaAsQ==}
+  react-transition-state@2.4.2:
+    resolution: {integrity: sha512-q6IKbL++JcTLmZUIHtVXuY/9ujluUvnZ9b0bKeXOhC9g66qInBv++fytT9s2XeoTAtVzmfBx8tGDoebVs8sO2A==}
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
@@ -3540,7 +3540,7 @@ snapshots:
 
   '@juggle/resize-observer@3.4.0': {}
 
-  '@microlink/react-json-view@1.31.65(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
+  '@microlink/react-json-view@1.31.66(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
     dependencies:
       react: 19.2.5
       react-base16-styling: 0.10.0
@@ -3840,11 +3840,11 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@szhsin/react-menu@4.5.1(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
+  '@szhsin/react-menu@4.5.3(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
     dependencies:
       react: 19.2.5
       react-dom: 19.2.5(react@19.2.5)
-      react-transition-state: 2.3.3(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+      react-transition-state: 2.4.2(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
 
   '@tabby_ai/hijri-converter@1.0.5': {}
 
@@ -5279,7 +5279,7 @@ snapshots:
       react: 19.2.5
       react-dom: 19.2.5(react@19.2.5)
 
-  react-transition-state@2.3.3(react-dom@19.2.5(react@19.2.5))(react@19.2.5):
+  react-transition-state@2.4.2(react-dom@19.2.5(react@19.2.5))(react@19.2.5):
     dependencies:
       react: 19.2.5
       react-dom: 19.2.5(react@19.2.5)
