@@ -1,4 +1,4 @@
-import{c as e}from"./rolldown-runtime-CY1IXT4p.js";import{c as t,i as n,j as r,l as i,n as a,s as o,t as s,u as c}from"./emotion-css.esm-CCwZ03vo.js";import{i as l,t as u}from"./react-D3MXj3B4.js";import{t as d}from"./PluginManagerFactory-D1yia8Ib.js";import{H as f}from"./vendor-CMCbMeP7.js";import{t as p}from"./useWebVitals-CBCYDall.js";var m=e(l(),1),h=e=>s`
+import{c as e}from"./rolldown-runtime-CY1IXT4p.js";import{c as t,i as n,j as r,l as i,n as a,s as o,t as s,u as c}from"./emotion-css.esm-DHDyr89h.js";import{i as l,t as u}from"./react-D3MXj3B4.js";import{t as d}from"./PluginManagerFactory-DaHGmmQC.js";import{H as f}from"./vendor-CLuD-BA6.js";import{t as p}from"./useWebVitals-HnRiudsk.js";var m=e(l(),1),h=e=>s`
     max-width: 1440px;
     padding: 10px;
     margin: 10px;
