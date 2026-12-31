@@ -1,7 +1,7 @@
 {
   "name": "@ui/main",
   "private": true,
-  "version": "3.6.12",
+  "version": "3.6.13",
   "type": "module",
   "engines": {
     "node": ">=24"
