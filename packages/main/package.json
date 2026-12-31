@@ -65,7 +65,7 @@
     "redux-thunk": "^3.1.0",
     "reselect": "^5.4.0",
     "slate": "0.148.4",
-    "slate-dom": "^0.124.1",
+    "slate-dom": "^0.148.3",
     "slate-history": "0.148.1",
     "slate-react": "^0.124.2",
     "tss-react": "^4.9.20",
