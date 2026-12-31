@@ -47,7 +47,7 @@ import{c as e}from"./rolldown-runtime-CY1IXT4p.js";import{F as t,M as n,N as r,V
             }
         }
     }
-`,ae=()=>{let e=s();return u(`div`,{className:d(ie(e)),children:[u(`div`,{className:`logo-section`,children:[o(`img`,{src:ne,style:{height:`20px`},alt:`Qryn View`,height:`20px`,className:`logo`}),o(`p`,{className:`version`,children:`3.6.13`}),o(`p`,{className:`path`,children:o(re,{})})]}),o(`div`,{style:{display:`flex`,alignItems:`center`},children:o(g,{section:`Status Bar`,localProps:e})}),o(te,{})]})},$=e=>p`
+`,ae=()=>{let e=s();return u(`div`,{className:d(ie(e)),children:[u(`div`,{className:`logo-section`,children:[o(`img`,{src:ne,style:{height:`20px`},alt:`Qryn View`,height:`20px`,className:`logo`}),o(`p`,{className:`version`,children:`3.6.14`}),o(`p`,{className:`path`,children:o(re,{})})]}),o(`div`,{style:{display:`flex`,alignItems:`center`},children:o(g,{section:`Status Bar`,localProps:e})}),o(te,{})]})},$=e=>p`
     background: ${e.background};
     display: flex;
     flex-direction: column;
